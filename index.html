@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventra - Premium Inventory Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span>Inventra</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section">MAIN MENU</div>
+                <a href="#dashboard" class="nav-link active" data-target="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+                
+                <div class="nav-section">INVENTORY SETUP</div>
+                <a href="#products" class="nav-link" data-target="products">
+                    <i class="fa-solid fa-box-open"></i>
+                    <span>Products</span>
+                </a>
+                <a href="#suppliers" class="nav-link" data-target="suppliers">
+                    <i class="fa-solid fa-truck-field"></i>
+                    <span>Suppliers</span>
+                </a>
+                <a href="#costs" class="nav-link" data-target="costs">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <span>Costs</span>
+                </a>
+
+                <div class="nav-section">INFRASTRUCTURE</div>
+                <a href="#branches" class="nav-link" data-target="branches">
+                    <i class="fa-solid fa-code-branch"></i>
+                    <span>Branches</span>
+                </a>
+                <a href="#stores" class="nav-link" data-target="stores">
+                    <i class="fa-solid fa-shop"></i>
+                    <span>Stores</span>
+                </a>
+                <a href="#racks" class="nav-link" data-target="racks">
+                    <i class="fa-solid fa-server"></i>
+                    <span>Racks</span>
+                </a>
+
+                <div class="nav-section">INTERNAL WORKFLOW</div>
+                <a href="#requests" class="nav-link" data-target="requests">
+                    <i class="fa-solid fa-hand-holding-hand"></i>
+                    <span>Staff Requests</span>
+                </a>
+                <a href="#approvals" class="nav-link" data-target="approvals">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <span>Approvals</span>
+                </a>
+                <a href="#dispatch" class="nav-link" data-target="dispatch">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Dispatch</span>
+                </a>
+
+                <div class="nav-section">ANALYTICS</div>
+                <a href="#reports" class="nav-link" data-target="reports">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Reports</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="avatar">Admin</div>
+                    <div class="user-details">
+                        <span class="user-name">System Admin</span>
+                        <span class="user-role">Inventory Manager</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn tooltip-container" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <button class="icon-btn tooltip-container" aria-label="Settings">
+                        <i class="fa-solid fa-gear"></i>
+                    </button>
+                    <button class="theme-toggle icon-btn tooltip-container" aria-label="Toggle Theme">
+                        <i class="fa-regular fa-moon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div class="page-container" id="page-container">
+                <!-- Page contents injected here via JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modal-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
